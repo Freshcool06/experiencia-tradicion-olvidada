@@ -1,0 +1,25 @@
+/* responsive.css */
+
+@media (max-width: 768px) {
+    /* 1. Ajustar el tamaño de los hotspots para que sean tocables */
+    .hotspot {
+        width: 12vw !important;
+        height: 12vw !important;
+    }
+
+    /* 2. Asegurar que las imágenes no se deformen */
+    .scene {
+        background-size: cover !important;
+    }
+
+    /* 3. Apilar botones en los modales */
+    .modal-buttons-container {
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+
+    /* 4. Ajustar tamaño de letra para que no se desborde */
+    h1, .slide-title {
+        font-size: 1.5rem !important;
+    }
+}
